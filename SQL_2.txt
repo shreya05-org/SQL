@@ -1,0 +1,13 @@
+# 16th JAN 2026
+create database rule_breakers;
+use rule_breakers;
+show databases;
+select * from phones;
+select distinct(processor_brand) from phones;
+select distinct(model) from phones;
+select count(distinct(model)) from phones;
+select count(distinct(processor_brand)) from phones;
+update phones set processor_brand='dimensity' where processor_brand='mediatek';
+select distinct(processor_brand) from phones;
+select * from phones where price>200000;
+select max(price) from phones;
