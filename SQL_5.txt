@@ -1,0 +1,16 @@
+#6th Feb
+use rule_breakers;
+show databases;
+select * from phones;
+select * from phones where brand_name="apple";
+select * from phones where rating>80;
+select * from phones where rating>80 order by rating;
+select * from phones where rating>80 order by rating desc;
+select * from phones where rating>80 order by rating limit 5;
+select distinct(processor_brand) from phones;
+select * from phones where brand_name="samsung" order by screen_size desc limit 5;
+select * from phones order by num_rear_cameras + num_front_cameras desc;
+select * from phones order by battery_capacity desc limit 1,1;
+select * from phones order by battery_capacity desc limit 2,1;
+select * from phones order by battery_capacity desc limit 3,1;
+select brand_name, model, rating from phones order by rating limit 1;
